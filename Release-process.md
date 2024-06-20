@@ -8,7 +8,7 @@
 
 ## Release
 
-1. Commit and create a tag. Make sure the tag does not have a "v" prefix.
+1. Commit and create a tag based on current main. Make sure the tag does not have a "v" prefix.
    ```
    git tag -a x.y.z -m "Release version x.y.z"
    ```
@@ -19,6 +19,6 @@
    git push upstream x.y.z
    ```
 3. Wait for CI job to finish and make sure the release is here in GitHub
-4. create a release branch based on current main
+4. Create a release branch based on current main
     1. `git checkout -b release/x.x`
     2. push to origin
