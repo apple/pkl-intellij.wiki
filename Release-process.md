@@ -21,5 +21,5 @@
 3. Wait for CI job to finish and make sure the release is here in GitHub
 4. Create a release branch based on current main
     1. `git checkout -b release/x.y`
-    2. push to origin
+    2. push to upstream
     3. wait for the website build to finish and check the changelog is there
