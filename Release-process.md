@@ -16,7 +16,7 @@
 
    These instructions assume that the apple/pkl-intellij remote is called "upstream". 
    ```
-   git push upstream x.y.z
+   git push upstream refs/tags/x.y.z
    ```
 3. Wait for CI job to finish and make sure the release is here in GitHub
 4. Create a release branch based on current main
