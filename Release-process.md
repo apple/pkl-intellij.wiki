@@ -3,8 +3,7 @@
 1. Add release notes to `docs/modules/ROOT/pages/CHANGELOG.adoc` and to `src/main/resources/META-INF/plugin.xml`
 2. Change version in `docs/antora.yml` and `gradle.properties`
 3. Commit message: "Prepare x.y.z release"
-3. Create a PR with these changes titled "Prepare release x.y.z" and merge it
-4. Wait for the main build to finish
+4. Create a PR with these changes titled "Prepare release x.y.z", get approval, and squash-merge it into main.
 
 ## Release
 
