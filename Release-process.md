@@ -29,7 +29,7 @@
 
     * If releasing new patch version, cherry-pick commits into existing `release/x.y`
         
-      If main is ahead of release/x.x:
+      If main is ahead of release/x.y:
 
         1. On main branch: `git fetch upstream && git pull upstream main`
         1. `git checkout release/x.y`
