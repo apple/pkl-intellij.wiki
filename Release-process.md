@@ -18,8 +18,22 @@
    git push upstream refs/tags/x.y.z
    ```
 3. Wait for CI job to finish and make sure the release is here in GitHub
-4. Create a release branch based on current main
-    1. `git checkout -b release/x.y`
-    2. push to upstream
-    3. trigger [CI for main of pkl-lang.org](https://app.circleci.com/pipelines/github/apple/pkl-lang.org?branch=main) (unless it's already running in time)
-    4. wait for the website build to finish and check the changelog is there
+4. 
+    * If releasing new minor version:
+   
+        Create a release branch based on current main
+    
+        1. `git checkout -b release/x.y`
+        2. push to upstream
+        3. trigger [CI for main of pkl-lang.org](https://app.circleci.com/pipelines/github/apple/pkl-lang.org?branch=main) (unless it's already running in time)
+
+    * If releasing new patch version, cherry-pick commits into existing `release/x.y`
+        
+      If main is ahead of release/x.x:
+
+        1. On main branch: `git fetch upstream && git pull upstream main`
+        1. `git checkout release/x.y`
+        1. `git merge --ff-only main`
+        1. `git push upstream release/x.y`
+
+5. wait for the website build to finish and check the changelog is there
