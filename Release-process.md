@@ -17,8 +17,7 @@
    ```
    git push upstream refs/tags/x.y.z
    ```
-3. Wait for CI job to finish and make sure the release is here in GitHub
-4. 
+3. Cut the release branch (don't wait for CI job to complete)
     * If releasing new minor version:
    
         Create a release branch based on current main
