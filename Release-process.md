@@ -24,7 +24,6 @@
 
         1. `git checkout -b release/x.y`
         2. push to upstream
-        3. trigger [CI for main of pkl-lang.org](https://app.circleci.com/pipelines/github/apple/pkl-lang.org?branch=main) (unless it's already running in time)
 
     * If releasing new patch version, cherry-pick commits into existing `release/x.y`
         
